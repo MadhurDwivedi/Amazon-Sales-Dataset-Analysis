@@ -1,4 +1,5 @@
 # 📦 Amazon Sales Analytics – Excel
+![Amazon Retail Sales Data Analysis Report](https://github.com/MadhurDwivedi/Amazon_Sales_Analytics_Excel/blob/main/Amazon%20Retail%20Sales%20Data%20Analysis%20Report.png)
 ## 📌 Project Objective
 The objective of this project is to analyze Amazon sales data using Microsoft Excel to evaluate overall sales performance, customer demand, and revenue contribution across branches and product lines.
 
